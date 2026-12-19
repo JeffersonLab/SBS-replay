@@ -318,18 +318,25 @@ earm.ecaldist = 8.14
 
 --------[ 2025-05-05 00:00:00 ] # Start GEP Kin. 3
 
-ebeam = 10.688
+#ebeam = 10.688 #old
 experiment = gep
 
-sbs.theta = -18.6
+ebeam = 10.6897 # applies nominal scale factor from EPICS HALLA:p to get "true" beam energy
+sbs.theta = -18.6127
+
+#sbs.theta = -18.6 #old
 sbs.pcentral = 6.8
-sbs.magdist = 1.628 # might need to change to 1.62 pending survey results
-sbs.hcaldist = 10.0 # might need to change pending survey results
+#sbs.magdist = 1.628 # might need to change to 1.62 pending survey results
+#sbs.hcaldist = 10.0 # might need to change pending survey results
+sbs.magdist = 1.6184
+sbs.hcaldist = 9.9872
 
 earm.theta = 27.0
 earm.pcentral = 4.8
 
 # I'm told ECAL dist is 6.011 m, plus we'll add 13.3 cm for the "effective z"
 # (this comes from Monte Carlo)
-earm.ecaldist = 6.144
+#earm.ecaldist = 6.144 #old
+# actual ECAL dist according to survey (will implement "effective z" via earm.ecal.position variables):
+earm.ecaldist = 6.00221
 
